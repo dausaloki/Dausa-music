@@ -1,5 +1,4 @@
 aiofiles
-aiohttp
 dnspython
 ffmpeg-python
 gitpython
@@ -23,3 +22,4 @@ youtube-search
 youtube-search-python
 yt-dlp
 six
+aiohttp==3.8.6
