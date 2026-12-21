@@ -38,4 +38,11 @@ Resso = RessoAPI()
 SoundCloud = SoundAPI()
 Telegram = TeleAPI()
 
-aiohttpsession = ClientSession()
+class _LazySession:
+    _s = None
+    def __getattr__(self, name):
+        if self._s is None:
+            self._s = ClientSession()
+        return getattr(self._s, name)
+
+aiohttpsession = _LazySession()
