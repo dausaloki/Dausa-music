@@ -19,7 +19,6 @@ from NihalX.utils.inline.play import (panel_markup_1,
                                           stream_markup,
                                           telegram_markup)
 from NihalX.utils.stream.autoclear import auto_clean
-from NihalX.utils.thumbnails import gen_thumb
 
 wrong = {}
 

@@ -12,7 +12,6 @@ from NihalX.utils.decorators import AdminRightsCheck
 from NihalX.utils.inline.play import (stream_markup,
                                           telegram_markup)
 from NihalX.utils.stream.autoclear import auto_clean
-from NihalX.utils.thumbnails import gen_thumb
 
 # Commands
 SKIP_COMMAND = get_command("SKIP_COMMAND")

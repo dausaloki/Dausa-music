@@ -18,7 +18,6 @@ from NihalX.utils.inline.play import (stream_markup,
 from NihalX.utils.inline.playlist import close_markup
 from NihalX.utils.pastebin import Nihalbin
 from NihalX.utils.stream.queue import put_queue, put_queue_index
-from NihalX.utils.thumbnails import gen_thumb
 
 
 async def stream(

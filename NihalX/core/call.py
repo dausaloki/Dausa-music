@@ -33,7 +33,6 @@ from NihalX.utils.exceptions import AssistantErr
 from NihalX.utils.inline.play import (stream_markup,
                                           telegram_markup)
 from NihalX.utils.stream.autoclear import auto_clean
-from NihalX.utils.thumbnails import gen_thumb
 
 autoend = {}
 counter = {}
