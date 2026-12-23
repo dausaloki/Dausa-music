@@ -1,3 +1,4 @@
+from NihalX import DummyAPI as CarbonAPI, DummyAPI as SpotifyAPI, DummyAPI as AppleAPI, DummyAPI as RessoAPI, DummyAPI as SoundAPI
 import re
 
 import spotipy
