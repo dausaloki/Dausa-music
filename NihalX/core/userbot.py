@@ -15,31 +15,31 @@ class Userbot(Client):
         self.one = Client(
             api_id=config.API_ID,
             api_hash=config.API_HASH,
-            name=str(config.STRING1),
+            name="NihalXAss1", session_string=str(config.STRING1),
             no_updates=True,
         )
         self.two = Client(
             api_id=config.API_ID,
             api_hash=config.API_HASH,
-            name=str(config.STRING2),
+            name="NihalXAss2", session_string=str(config.STRING2),
             no_updates=True,
         )
         self.three = Client(
             api_id=config.API_ID,
             api_hash=config.API_HASH,
-            name=str(config.STRING3),
+            name="NihalXAss3", session_string=str(config.STRING3),
             no_updates=True,
         )
         self.four = Client(
             api_id=config.API_ID,
             api_hash=config.API_HASH,
-            name=str(config.STRING4),
+            name="NihalXAss4", session_string=str(config.STRING4),
             no_updates=True,
         )
         self.five = Client(
             api_id=config.API_ID,
             api_hash=config.API_HASH,
-            name=str(config.STRING5),
+            name="NihalXAss5", session_string=str(config.STRING5),
             no_updates=True,
         )
 
@@ -74,7 +74,7 @@ class Userbot(Client):
                 LOGGER(__name__).error(
                     f"Assistant Account 1 has failed to access the log Group. Make sure that you have added your assistant to your log group and promoted as admin ! "
                 )
-                sys.exit()
+                pass
         if config.STRING2:
             await self.two.start()
             try:
@@ -101,7 +101,7 @@ class Userbot(Client):
                 LOGGER(__name__).error(
                     f"Assistant Account 2 has failed to access the log Group. Make sure that you have added your assistant to your log group and promoted as admin ! "
                 )
-                sys.exit()
+                pass
             LOGGER(__name__).info(
                 f"Assistant Two Started as {self.two.name}"
             )
@@ -131,7 +131,7 @@ class Userbot(Client):
                 LOGGER(__name__).error(
                     f"Assistant Account 3 has failed to access the log Group. Make sure that you have added your assistant to your log group and promoted as admin ! "
                 )
-                sys.exit()
+                pass
             LOGGER(__name__).info(
                 f"Assistant Three Started as {self.three.name}"
             )
@@ -161,7 +161,7 @@ class Userbot(Client):
                 LOGGER(__name__).error(
                     f"Assistant Account 4 has failed to access the log Group. Make sure that you have added your assistant to your log group and promoted as admin ! "
                 )
-                sys.exit()
+                pass
             LOGGER(__name__).info(
                 f"Assistant Four Started as {self.four.name}"
             )
@@ -191,7 +191,7 @@ class Userbot(Client):
                 LOGGER(__name__).error(
                     f"Assistant Account 5 has failed to access the log Group. Make sure that you have added your assistant to your log group and promoted as admin ! "
                 )
-                sys.exit()
+                pass
             LOGGER(__name__).info(
                 f"Assistant Five Started as {self.five.name}"
         )
