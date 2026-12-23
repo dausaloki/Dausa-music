@@ -1,3 +1,9 @@
+class DummyAPI:
+    def __getattr__(self, name):
+        async def _noop(*args, **kwargs): return None
+        return _noop
+CarbonAPI = SpotifyAPI = AppleAPI = RessoAPI = SoundAPI = DummyAPI
+
 from NihalX.core.bot import NihalXBot
 from NihalX.core.dir import dirr
 from NihalX.core.git import git
