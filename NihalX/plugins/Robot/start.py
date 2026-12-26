@@ -13,7 +13,10 @@ from NihalX import Telegram, YouTube, app
 from NihalX.misc import SUDOERS
 try:
 try:
+    try:
     from NihalX.plugins.Robot.playlist import del_plist_msg
+except Exception:
+    async def del_plist_msg(*a, **k): pass
 except Exception:
     async def del_plist_msg(*a, **k): pass
 except Exception:
