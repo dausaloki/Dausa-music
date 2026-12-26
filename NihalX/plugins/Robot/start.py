@@ -15,7 +15,10 @@ try:
     from NihalX.plugins.Robot.playlist import del_plist_msg
 except Exception:
     async def del_plist_msg(*a, **k): pass
-from NihalX.plugins.Robot.sudoers import sudoers_list
+try:
+    from NihalX.plugins.Robot.sudoers import sudoers_list
+except Exception:
+    async def sudoers_list(*a, **k): pass
 from NihalX.utils.database import (add_served_chat,
                                        add_served_user,
                                        blacklisted_chats,
