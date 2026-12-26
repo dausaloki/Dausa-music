@@ -13,31 +13,31 @@ assistantids = []
 class Userbot(Client):
     def __init__(self):
         self.one = Client(
-            api_id=config.API_ID, no_updates=True,
+            api_id=config.API_ID,
             api_hash=config.API_HASH,
             name="NihalXAss1", session_string=str(config.STRING1),
             no_updates=True,
         )
         self.two = Client(
-            api_id=config.API_ID, no_updates=True,
+            api_id=config.API_ID,
             api_hash=config.API_HASH,
             name="NihalXAss2", session_string=str(config.STRING2),
             no_updates=True,
         )
         self.three = Client(
-            api_id=config.API_ID, no_updates=True,
+            api_id=config.API_ID,
             api_hash=config.API_HASH,
             name="NihalXAss3", session_string=str(config.STRING3),
             no_updates=True,
         )
         self.four = Client(
-            api_id=config.API_ID, no_updates=True,
+            api_id=config.API_ID,
             api_hash=config.API_HASH,
             name="NihalXAss4", session_string=str(config.STRING4),
             no_updates=True,
         )
         self.five = Client(
-            api_id=config.API_ID, no_updates=True,
+            api_id=config.API_ID,
             api_hash=config.API_HASH,
             name="NihalXAss5", session_string=str(config.STRING5),
             no_updates=True,
