@@ -269,11 +269,11 @@ class YouTubeAPI:
 
         def audio_dl():
             ydl_optssx = {
-                "format": "bestaudio/best",
+                "format": "bestaudio/best/ba/b",
                 "outtmpl": "downloads/%(id)s.%(ext)s",
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "web_safari"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
             }
             x = yt_dlp.YoutubeDL(ydl_optssx)
@@ -292,7 +292,7 @@ class YouTubeAPI:
                 "outtmpl": "downloads/%(id)s.%(ext)s",
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "web_safari"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
             }
             x = yt_dlp.YoutubeDL(ydl_optssx)
@@ -313,7 +313,7 @@ class YouTubeAPI:
                 "outtmpl": fpath,
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "web_safari"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
                 "prefer_ffmpeg": True,
                 "merge_output_format": "mp4",
@@ -328,7 +328,7 @@ class YouTubeAPI:
                 "outtmpl": fpath,
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "web_safari"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
                 "prefer_ffmpeg": True,
                 "postprocessors": [
