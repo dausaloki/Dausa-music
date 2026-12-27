@@ -179,8 +179,8 @@ async def play_commnd(
                         message.from_user.id,
                     )
                 except Exception as e:
-                    print(e)
-                    return await mystic.edit_text(_["play_3"])
+                    import traceback; traceback.print_exc()
+                    return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "playlist"
                 plist_type = "yt"
                 if "&" in url:
@@ -193,8 +193,8 @@ async def play_commnd(
                 try:
                     details, track_id = await YouTube.track(url)
                 except Exception as e:
-                    print(e)
-                    return await mystic.edit_text(_["play_3"])
+                    import traceback; traceback.print_exc()
+                    return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "youtube"
                 img = details["thumb"]
                 cap = _["play_11"].format(
@@ -214,8 +214,8 @@ async def play_commnd(
                 try:
                     details, track_id = await Spotify.track(url)
                 except Exception as e:
-            print("PLAY_ERROR:", e)
-                    return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "youtube"
                 img = details["thumb"]
                 cap = _["play_11"].format(
@@ -225,8 +225,8 @@ async def play_commnd(
                 try:
                     details, plist_id = await Spotify.playlist(url)
                 except Exception as e:
-            print("PLAY_ERROR:", e)
-                    return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "playlist"
                 plist_type = "spplay"
                 img = config.SPOTIFY_PLAYLIST_IMG_URL
@@ -237,8 +237,8 @@ async def play_commnd(
                 try:
                     details, plist_id = await Spotify.album(url)
                 except Exception as e:
-            print("PLAY_ERROR:", e)
-                    return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "playlist"
                 plist_type = "spalbum"
                 img = config.SPOTIFY_ALBUM_IMG_URL
@@ -249,8 +249,8 @@ async def play_commnd(
                 try:
                     details, plist_id = await Spotify.artist(url)
                 except Exception as e:
-            print("PLAY_ERROR:", e)
-                    return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "playlist"
                 plist_type = "spartist"
                 img = config.SPOTIFY_ARTIST_IMG_URL
@@ -264,8 +264,8 @@ async def play_commnd(
                 try:
                     details, track_id = await Apple.track(url)
                 except Exception as e:
-            print("PLAY_ERROR:", e)
-                    return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "youtube"
                 img = details["thumb"]
                 cap = _["play_11"].format(
@@ -276,8 +276,8 @@ async def play_commnd(
                 try:
                     details, plist_id = await Apple.playlist(url)
                 except Exception as e:
-            print("PLAY_ERROR:", e)
-                    return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
                 streamtype = "playlist"
                 plist_type = "apple"
                 cap = _["play_13"].format(
@@ -290,7 +290,8 @@ async def play_commnd(
             try:
                 details, track_id = await Resso.track(url)
             except Exception as e:
-                return await mystic.edit_text(_["play_3"])
+                import traceback; traceback.print_exc()
+                return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
             streamtype = "youtube"
             img = details["thumb"]
             cap = _["play_11"].format(
@@ -300,8 +301,8 @@ async def play_commnd(
             try:
                 details, track_path = await SoundCloud.download(url)
             except Exception as e:
-            print("PLAY_ERROR:", e)
-                return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
             duration_sec = details["duration_sec"]
             if duration_sec > config.DURATION_LIMIT:
                 return await mystic.edit_text(
@@ -385,8 +386,8 @@ async def play_commnd(
         try:
             details, track_id = await YouTube.track(query)
         except Exception as e:
-            print("PLAY_ERROR:", e)
-            return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
         streamtype = "youtube"
     if str(playmode) == "Direct":
         if not plist_type:
@@ -536,8 +537,8 @@ async def play_music(client, CallbackQuery, _):
     try:
         details, track_id = await YouTube.track(vidid, True)
     except Exception as e:
-            print("PLAY_ERROR:", e)
-        return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
     if details["duration_min"]:
         duration_sec = time_to_seconds(details["duration_min"])
         if duration_sec > config.DURATION_LIMIT:
@@ -649,32 +650,32 @@ async def play_playlists_command(client, CallbackQuery, _):
                 True,
             )
         except Exception as e:
-            print("PLAY_ERROR:", e)
-            return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
     if ptype == "spplay":
         try:
             result, spotify_id = await Spotify.playlist(videoid)
         except Exception as e:
-            print("PLAY_ERROR:", e)
-            return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
     if ptype == "spalbum":
         try:
             result, spotify_id = await Spotify.album(videoid)
         except Exception as e:
-            print("PLAY_ERROR:", e)
-            return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
     if ptype == "spartist":
         try:
             result, spotify_id = await Spotify.artist(videoid)
         except Exception as e:
-            print("PLAY_ERROR:", e)
-            return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
     if ptype == "apple":
         try:
             result, apple_id = await Apple.playlist(videoid, True)
         except Exception as e:
-            print("PLAY_ERROR:", e)
-            return await mystic.edit_text(_["play_3"])
+            import traceback; traceback.print_exc()
+            return await mystic.edit_text(f\"❌ Error: {type(e).__name__}: {e}\")
     try:
         await stream(
             _,
