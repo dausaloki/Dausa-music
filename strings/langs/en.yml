@@ -376,3 +376,127 @@ sug_26 : "You can change language of the bot to available languages for easy und
 sug_27 : "Bot has a feature called **Force Play**.\n\n**Force Play** stops the playing track on voice chat and starts playing the searched track instantly without disturbing/clearing queue.\n\nCommand: /playforce"
 
 auth_8 : "✅ <b>Auth 8</b>"
+
+admin_1 : "✅ <b>Admin 1</b> : {0}"
+
+admin_10 : "✅ <b>Admin 10</b> : {0}"
+
+admin_11 : "✅ <b>Admin 11</b> : {0}"
+
+admin_12 : "✅ <b>Admin 12</b> : {0}"
+
+admin_13 : "✅ <b>Admin 13</b> : {0}"
+
+admin_14 : "✅ <b>Admin 14</b> : {0}"
+
+admin_15 : "✅ <b>Admin 15</b> : {0}"
+
+admin_16 : "✅ <b>Admin 16</b> : {0}"
+
+admin_18 : "✅ <b>Admin 18</b> : {0}"
+
+admin_19 : "✅ <b>Admin 19</b> : {0}"
+
+admin_2 : "✅ <b>Admin 2</b> : {0}"
+
+admin_20 : "✅ <b>Admin 20</b> : {0}"
+
+admin_21 : "✅ <b>Admin 21</b> : {0}"
+
+admin_22 : "✅ <b>Admin 22</b> : {0}"
+
+admin_23 : "✅ <b>Admin 23</b> : {0}"
+
+admin_24 : "✅ <b>Admin 24</b> : {0}"
+
+admin_25 : "✅ <b>Admin 25</b> : {0}"
+
+admin_26 : "✅ <b>Admin 26</b> : {0}"
+
+admin_27 : "✅ <b>Admin 27</b> : {0}"
+
+admin_28 : "✅ <b>Admin 28</b> : {0}"
+
+admin_29 : "✅ <b>Admin 29</b> : {0}"
+
+admin_3 : "✅ <b>Admin 3</b> : {0}"
+
+admin_30 : "✅ <b>Admin 30</b> : {0}"
+
+admin_31 : "✅ <b>Admin 31</b> : {0}"
+
+admin_32 : "✅ <b>Admin 32</b> : {0}"
+
+admin_33 : "✅ <b>Admin 33</b> : {0}"
+
+admin_34 : "✅ <b>Admin 34</b> : {0}"
+
+admin_4 : "✅ <b>Admin 4</b> : {0}"
+
+admin_9 : "✅ <b>Admin 9</b> : {0}"
+
+auth_6 : "✅ <b>Auth 6</b> : {0}"
+
+auth_7 : "✅ <b>Auth 7</b> : {0}"
+
+call_1 : "✅ <b>Call 1</b> : {0}"
+
+call_10 : "✅ <b>Call 10</b> : {0}"
+
+call_2 : "✅ <b>Call 2</b> : {0}"
+
+call_3 : "✅ <b>Call 3</b> : {0}"
+
+call_4 : "✅ <b>Call 4</b> : {0}"
+
+call_5 : "✅ <b>Call 5</b> : {0}"
+
+call_6 : "✅ <b>Call 6</b> : {0}"
+
+call_9 : "✅ <b>Call 9</b> : {0}"
+
+general_2 : "⚠️ <b>sᴏᴍᴇᴛʜɪɴɢ ᴡᴇɴᴛ ᴡʀᴏɴɢ ᴡʜɪʟᴇ ᴘʀᴏᴄᴇssɪɴɢ ʏᴏᴜʀ ǫᴜᴇʀʏ.</b>\n\nᴇxᴄᴇᴘᴛɪᴏɴ : <code>{0}</code>"
+
+general_3 : "⚠️ <b>sᴏᴍᴇᴛʜɪɴɢ ᴡᴇɴᴛ ᴡʀᴏɴɢ ᴡʜɪʟᴇ ᴘʀᴏᴄᴇssɪɴɢ ʏᴏᴜʀ ǫᴜᴇʀʏ.</b>\n\nᴇxᴄᴇᴘᴛɪᴏɴ : <code>{0}</code>"
+
+general_4 : "❌ <b>ʏᴏᴜ ᴀʀᴇ ᴀɴ ᴀɴᴏɴʏᴍᴏᴜs ᴀᴅᴍɪɴ ɪɴ ᴛʜɪs ᴄʜᴀᴛ.</b>\n\nʀᴇᴠᴇʀᴛ ʙᴀᴄᴋ ᴛᴏ ᴜsᴇʀ ᴀᴄᴄᴏᴜɴᴛ ꜰᴏʀ ᴜsɪɴɢ ᴍᴇ."
+
+general_5 : "❌ <b>ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪssɪᴏɴs ᴛᴏ ᴍᴀɴᴀɢᴇ ᴠᴏɪᴄᴇ ᴄʜᴀᴛs.</b>"
+
+general_6 : "⚠️ <b>ɴᴏ ᴀᴄᴛɪᴠᴇ ᴠᴏɪᴄᴇ ᴄʜᴀᴛ ꜰᴏᴜɴᴅ.</b>"
+
+help_1 : "✅ <b>Help 1</b> : {0}"
+
+help_2 : "✅ <b>Help 2</b> : {0}"
+
+setting_1 : "✅ <b>Setting 1</b> : {0}"
+
+setting_10 : "✅ <b>Setting 10</b> : {0}"
+
+setting_11 : "✅ <b>Setting 11</b> : {0}"
+
+setting_3 : "✅ <b>Setting 3</b> : {0}"
+
+setting_4 : "✅ <b>Setting 4</b> : {0}"
+
+setting_5 : "✅ <b>Setting 5</b> : {0}"
+
+setting_9 : "✅ <b>Setting 9</b> : {0}"
+
+start_1 : "✅ <b>Start 1</b> : {0}"
+
+start_2 : "✅ <b>Start 2</b> : {0}"
+
+start_3 : "✅ <b>Start 3</b> : {0}"
+
+start_4 : "✅ <b>Start 4</b> : {0}"
+
+start_5 : "✅ <b>Start 5</b> : {0}"
+
+start_6 : "✅ <b>Start 6</b> : {0}"
+
+start_7 : "✅ <b>Start 7</b> : {0}"
+
+tg_1 : "✅ <b>Tg 1</b> : {0}"
+
+tg_2 : "✅ <b>Tg 2</b> : {0}"

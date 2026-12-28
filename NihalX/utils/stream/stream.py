@@ -1,3 +1,4 @@
+from NihalX.utils.thumbnails import gen_thumb
 import os
 from random import randint
 from typing import Union
