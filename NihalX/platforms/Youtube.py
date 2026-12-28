@@ -272,7 +272,7 @@ class YouTubeAPI:
                 "outtmpl": "downloads/%(id)s.%(ext)s",
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "extractor_args": {"youtube": {"player_client": ["android_vr", "web"]}}, "cookiefile": None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "mweb"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
             }
             x = yt_dlp.YoutubeDL(ydl_optssx)
@@ -291,7 +291,7 @@ class YouTubeAPI:
                 "outtmpl": "downloads/%(id)s.%(ext)s",
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "extractor_args": {"youtube": {"player_client": ["android_vr", "web"]}}, "cookiefile": None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "mweb"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
             }
             x = yt_dlp.YoutubeDL(ydl_optssx)
@@ -312,7 +312,7 @@ class YouTubeAPI:
                 "outtmpl": fpath,
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "extractor_args": {"youtube": {"player_client": ["android_vr", "web"]}}, "cookiefile": None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "mweb"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
                 "prefer_ffmpeg": True,
                 "merge_output_format": "mp4",
@@ -327,7 +327,7 @@ class YouTubeAPI:
                 "outtmpl": fpath,
                 "geo_bypass": True,
                 "nocheckcertificate": True,
-                "quiet": True, "extractor_args": {"youtube": {"player_client": ["android_vr", "web"]}}, "cookiefile": None,
+                "quiet": True, "extractor_args": {"youtube": {"player_client": ["web", "mweb"]}}, "cookiefile": "cookies.txt" if __import__("os").path.exists("cookies.txt") else None,
                 "no_warnings": True,
                 "prefer_ffmpeg": True,
                 "postprocessors": [
