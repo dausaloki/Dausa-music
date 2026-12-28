@@ -20,7 +20,8 @@ tgcrypto
 numpy
 youtube-search
 youtube-search-python
-yt-dlp
+
 six
 aiohttp==3.8.6
 httpx==0.27.2
+yt-dlp[default]
