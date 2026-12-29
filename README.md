@@ -37,7 +37,7 @@
 <h3> 𝗛𝗘𝗥𝗢𝗞𝗨 𝗗𝗘𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗕𝗨𝗧𝗧𝗢𝗡 </h3>
 </h3>
 
-<p align="center"><a href="https://dashboard.FADEHOST.com/new?template=https://github.com/lokeshdausaaa/Dausa-music"> <img src="IMAGE_LINK_PENDING" width="620" height="198.45"/></a></p>
+<p align="center"><a href="https://dashboard.FADEHOST.com/new?template=https://github.com/lokeshdausaaa/Dausa-music"> <img src="https://img.shields.io/badge/DEPLOY%20ON%20FADEHOST-6B4FBB?style=for-the-badge&logo=rocket&logoColor=white" width="620" height="198.45"/></a></p>
 
 
 
