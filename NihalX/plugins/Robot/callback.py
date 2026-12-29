@@ -1,3 +1,4 @@
+from NihalX.utils.thumbnails import gen_thumb
 import random
 
 from pyrogram import filters

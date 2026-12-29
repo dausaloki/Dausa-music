@@ -1,3 +1,4 @@
+from NihalX.utils.thumbnails import gen_thumb
 import asyncio
 from datetime import datetime, timedelta
 from typing import Union

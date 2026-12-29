@@ -1,3 +1,4 @@
+from NihalX.utils.thumbnails import gen_thumb
 from pyrogram import filters
 from pyrogram.types import InlineKeyboardMarkup, Message
 
