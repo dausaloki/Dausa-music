@@ -103,7 +103,7 @@ clean = {}
 
 autoclean = []
 
-START_IMG_URL = getenv("START_IMG_URL", "https://i.postimg.cc/sDtyNnZH/20231123-232120.png")
+START_IMG_URL = getenv("START_IMG_URL", "https://envs.sh/WZy95H3q.bin")
 
 PING_IMG_URL = getenv(
     "PING_IMG_URL",

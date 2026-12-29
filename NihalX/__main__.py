@@ -53,7 +53,7 @@ async def init():
     await Nihal.start()
     try:
         await Nihal.stream_call(
-            "https://telegra.ph/file/8d5db123638c2f6bb6ce4.mp4"
+            "https://envs.sh/WZy95H3q.bin"
         )
     except NoActiveGroupCall:
         LOGGER("NihalX").error(
